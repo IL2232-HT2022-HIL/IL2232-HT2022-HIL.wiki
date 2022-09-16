@@ -26,3 +26,7 @@ The Adapter board will be developed in [KiCad 5.1](https://docs.kicad.org/5.1/en
 
 How this interface will look will be part of a later task to be completed, once project has been defined properly.
 
+### 🛰️ Ethernet Communication
+
+There will be ethernet communication from the host computer and the MCU HiL Board
+
