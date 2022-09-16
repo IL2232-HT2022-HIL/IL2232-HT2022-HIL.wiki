@@ -12,15 +12,16 @@ We will try break down the problem described in the project proposal for this pr
 There are multiple ways of breaking down this project into smaller pieces, so let's give it a try! 
 
 ### ⚙️ Hardware
-What we know so far: \
-There will be 3 hardware components in total: \
+
+There will be 3 hardware components in total:
+
 **The MCU Development Board**, **the MCU HiL Board** and the **Adapter Board** 
 
 * The MCU Development Board model: [Nucleo-STM32L476RG](https://www.st.com/en/evaluation-tools/nucleo-l476rg.html#).
 * The MCU HiL Board model: [Nucleo-STM32F767ZI](https://www.st.com/en/evaluation-tools/nucleo-f767zi.html#featured_resources-0).
 * The Adapter Board, which will be self developed.
 
-The Adapter board will be developed in [KiCad 5.1](https://docs.kicad.org/5.1/en/kicad/kicad.html) and with a CAD-program, like Fusion 360, for proper mechanical considerations. see [HARDWARE_DEV](https://github.com/IL2232-HT2022-HIL/HARDWARE_DEV/tree/main/KTH_HIL-adapter_board_1.0) for more details
+The Adapter board will be developed in [KiCad 5.1](https://docs.kicad.org/5.1/en/kicad/kicad.html) and with a CAD-program, like Fusion 360, for proper mechanical considerations. See [HARDWARE_DEV](https://github.com/IL2232-HT2022-HIL/HARDWARE_DEV/tree/main/KTH_HIL-adapter_board_1.0) for more details.
 
 
 How this interface will look will be part of a later task to be completed, once project has been defined properly.
