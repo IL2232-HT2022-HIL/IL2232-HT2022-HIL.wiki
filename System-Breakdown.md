@@ -10,3 +10,10 @@ We will try break down the problem described in the project proposal for this pr
 ## 🔢 A starting point 
 
 There are multiple ways of breaking down this project into smaller pieces, so let's give it a try! 
+
+### ⚙️ Hardware
+What we know so far: 
+* There will be 3 hardware components in total: The MCU Development Board, the MCU HiL Board and the adapter combining the two boards.
+* The MCU Development Board model:[Nucleo-STM32L476RG](https://www.st.com/en/evaluation-tools/nucleo-l476rg.html#)
+* The MCU HiL Board model: [Nucleo-STM32F767ZI](https://www.st.com/en/evaluation-tools/nucleo-f767zi.html#featured_resources-0)
+* 
