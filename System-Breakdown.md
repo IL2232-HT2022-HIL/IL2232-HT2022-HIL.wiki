@@ -11,6 +11,10 @@ We will try break down the problem described in the project proposal for this pr
 
 There are multiple ways of breaking down this project into smaller pieces, so let's give it a try! 
 
+### 📒 WBS
+
+<img src="https://github.com/IL2232-HT2022-HIL/IL2232-HT2022-HIL/blob/8ec9615b783cd42379972fcac06018ddd30ea740/HIL_WBS-3.png" width="700">
+
 ### ⚙️ Hardware
 
 There will be 3 hardware components in total:
